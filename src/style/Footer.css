@@ -1,0 +1,12 @@
+footer {
+
+	color: aliceblue;
+	padding: 30px;
+	text-align: center;
+	bottom: 0;
+	width: 100%;
+  }
+  
+  footer p {
+	margin: 0;
+  }

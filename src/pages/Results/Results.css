@@ -1,0 +1,41 @@
+.Resultsform {
+  background-image: url("../../assets/images/Abstract-Plain-White-Wallpaper-.jpg");
+  background-size: cover;
+  background-position: center;
+  max-width: 800px;
+  margin: auto;
+  padding: 20px;
+}
+
+.result {
+  text-align: center;
+  margin-top: -120px;
+  padding: 50px;
+}
+
+
+.mb-4 {
+  margin-bottom: 1.5rem;
+}
+
+p {
+  margin-bottom: 1rem;
+  font-size: 1.2rem;
+  line-height: 1.5;
+}
+
+p:last-child {
+  margin-bottom: 0;
+}
+
+.alert {
+  padding: 1rem;
+  margin-bottom: 1rem;
+  border-radius: 0.25rem;
+}
+
+.alert-success {
+  color: #155724;
+  background-color: #d4edda;
+  border-color: #c3e6cb;
+}
