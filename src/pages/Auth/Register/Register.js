@@ -11,23 +11,23 @@ const Register = () =>{
                     <h2 class="hh2">Register</h2>
                     <div class="inputbox">
                         <ion-icon name="person-outline"></ion-icon>
-                        <input type="text" required/>
-                        <label for="">Full Name</label>
+                        <input type="text" id="register-name" required/>
+                        <label htmlFor="register-name">Full Name</label>
                     </div>
                     <div class="inputbox">
                         <ion-icon name="mail-outline"></ion-icon>
-                        <input type="email" required/>
-                        <label for="">Email</label>
+                        <input type="email" id="register-email" required/>
+                        <label htmlFor="register-email">Email</label>
                     </div>
                     <div class="inputbox">
                         <ion-icon name="lock-closed-outline"></ion-icon>
-                        <input type="password" required/>
-                        <label for="">Password</label>
+                        <input type="password" id="register-password" required/>
+                        <label htmlFor="register-password">Password</label>
                     </div>
                     <div class="inputbox">
                         <ion-icon name="lock-closed-outline"></ion-icon>
-                        <input type="password" required/>
-                        <label for="">Confirm Password</label>
+                        <input type="password" id="register-confirm-password" required/>
+                        <label htmlFor="register-confirm-password">Confirm Password</label>
                     </div>
                     <Link to={"/Login"} class='Buton'>Register</Link>
                 </form>

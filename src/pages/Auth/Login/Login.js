@@ -11,13 +11,13 @@ const Login = () =>{
                     <h2 class="hh2">Login</h2>
                     <div class="inputbox">
                         <ion-icon name="mail-outline"></ion-icon>
-                        <input type="email" required/>
-                        <label for="">Email</label>
+                        <input type="email" id="login-email" required/>
+                        <label htmlFor="login-email">Email</label>
                     </div>
                     <div class="inputbox">
                         <ion-icon name="lock-closed-outline"></ion-icon>
-                        <input type="password" required/>
-                        <label for="">Password</label>
+                        <input type="password" id="login-password" required/>
+                        <label htmlFor="login-password">Password</label>
                     </div>
                     <div class="forget">
                         <label for=""><input type="checkbox"/>Remember Me </label>

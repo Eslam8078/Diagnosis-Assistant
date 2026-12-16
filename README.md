@@ -8,9 +8,9 @@ A responsive **React.js medical diagnosis assistant interface** designed around 
 - Diagnosis workflow and result pages
 - Client-side routing with React Router
 - Responsive UI with Bootstrap and React-Bootstrap
-- Multilingual support with i18next
+- English / Arabic switching built into the pages
 - Reusable shared components and structured page organization
-- API integration with Axios
+- No backend: the diagnosis result screen is a static placeholder
 
 ## Tech Stack
 
